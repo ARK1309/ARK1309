@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+ 🔭 I’m currently working on Global Hack Week 2026!!!
+- 🌱 I’m currently learning how to code and use GitHub.
+- 😄 Pronouns: He/Him
 <!--
 **ARK1309/ARK1309** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
